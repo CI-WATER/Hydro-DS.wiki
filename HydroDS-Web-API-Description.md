@@ -33,7 +33,7 @@
     - parameter name: **ymax**
     - value type: decimal
     - required: yes
- - response JSON data: {'success': true, 'data':{'output_raster': url of the output raster}, 'error':[]}
+ - response JSON data: {'success': true, 'data':{'output_raster': url of the output raster file}, 'error':[]}
 - Description: **Subset raster to reference**
   - HTTP method: GET
   - URL: http://hydro-ds.uwrl.usu.edu:20199/api/dataservice/subsetrastertoreference
@@ -42,9 +42,23 @@
     - value type: string (HydroDS url file path of a raster file (user owned) to be subsetted)
     - required: yes
     - parameter name: **reference_raster**
-    - value type: string (HydroDS url file path of a raster file (user owned) to be used as a reference)
+    - value type: string (HydroDS url file path of a raster file (user owned) to be used as a reference for subsetting)
     - required: yes
     - parameter name: **output_raster**
     - value type: string (name for the output raster file)
     - required: yes   
- - response JSON data: {'success': true, 'data':{'output_raster': url of the output raster}, 'error':[]}
+ - response JSON data: {'success': true, 'data':{'output_raster': url of the output raster file}, 'error':[]}
+- Description: **Subset NetCDF to reference raster**
+  - HTTP method: GET
+  - URL: http://hydro-ds.uwrl.usu.edu:20199/api/dataservice/subsetnetcdftoreference
+  - Query parameters:
+    - parameter name: **input_netcdf**
+    - value type: string (HydroDS url file path for a NetCDF file (user owned) to be subsetted or a file name of NetCDF data resource file supported by HydroDS)
+    - required: yes
+    - parameter name: **reference_raster**
+    - value type: string (HydroDS url file path of a raster file (user owned) to be used as a reference for subsetting)
+    - required: yes
+    - parameter name: **output_netcdf**
+    - value type: string (name for the output netcdf file)
+    - required: yes   
+ - response JSON data: {'success': true, 'data':{'output_netcdf': url of the output netcdf file}, 'error':[]}
