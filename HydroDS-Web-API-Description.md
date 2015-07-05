@@ -61,4 +61,24 @@
     - parameter name: **output_netcdf**
     - value type: string (name for the output netcdf file)
     - required: yes   
- - response JSON data: {'success': true, 'data':{'output_netcdf': url of the output netcdf file}, 'error':[]}
+ - response JSON data: {'success': true, 'data':{'output_netcdf': url of the output NetCDF file}, 'error':[]}
+- Description: **Subset NetCDF by time dimension**
+  - HTTP method: GET
+  - URL: http://hydro-ds.uwrl.usu.edu:20199/api/dataservice/subsetnetcdfbytime
+  - Query parameters:
+    - parameter name: **input_netcdf**
+    - value type: string (HydroDS url file path for a NetCDF file (user owned) to be subsetted)
+    - required: yes
+    - parameter name: **time_dim_name**
+    - value type: string (name of the time dimension variable in the input NetCDF file)
+    - required: yes
+    - parameter name: **start_time_index**
+    - value type: integer (day of the start year)
+    - required: yes
+    - parameter name: **end_time_index**
+    - value type: integer (day of the end year)
+    - required: yes
+    - parameter name: **output_netcdf**
+    - value type: string (name for the output NetCDF file)
+    - required: yes   
+ - response JSON data: {'success': true, 'data':{'output_netcdf': url of the output NetCDF file}, 'error':[]}
