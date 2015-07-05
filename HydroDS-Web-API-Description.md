@@ -15,6 +15,16 @@
 - HTTP Code:405
   - A JSON dictionary: {"detail": 'a message indicating what HTTP method is not allowed.'}
 
+##Web API end point for listing supported services:
+- HTTP method: GET
+- URL: http://hydro-ds.uwrl.usu.edu:20199/api/dataservice/capabilities/list
+- response JSON data: {'success': true, 'data':[{'service_name': name of the service, 'description': description of the service}, {...}], 'error':[]}
+
+##Web API end point for getting information on a specific service:
+- HTTP method: GET
+- URL: http://hydro-ds.uwrl.usu.edu:20199/api/dataservice/info/[service_name]
+- response JSON data: {'success': true, 'data':{'[service_name]': {'parameters':[{'name': name of parameter, 'description': description of parameter, 'required': true/false, 'type': parameter data type}, {...}], 'error':[]}
+
 ##Here is a list of currently supported Web API end points:
 
 - Description: **Subset raster**
