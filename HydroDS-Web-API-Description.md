@@ -18,7 +18,7 @@
 ##Web API end point for listing supported services:
 - HTTP method: GET
 - URL: http://hydro-ds.uwrl.usu.edu:20199/api/dataservice/capabilities/list
-- response JSON data: {'success': true, 'data':[{'service_name': name of the service, 'description': description of the service}, {...}], 'error':[]}
+- response JSON data: {'success': true, 'data':[{'service_name': name of the service, 'description': description of the service, 'service_info_url': url for detail service information}, {...}], 'error':[]}
 
 ##Web API end point for getting information on a specific service:
 - HTTP method: GET
