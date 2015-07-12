@@ -1,4 +1,4 @@
-##HydroDS Web API (DRAFT)##
+##HydroDS Web API##
 
 **Web API Response Format:**
 - HTTP Code: 200
